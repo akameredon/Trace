@@ -1,0 +1,10 @@
+{
+  "name": "Trace",
+  "description": "An ultra-minimalist personal logging dashboard with a deep royal blue and muted gold aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
